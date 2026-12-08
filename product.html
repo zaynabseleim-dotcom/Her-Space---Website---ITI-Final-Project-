@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LUMÉ | Product</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        LUMÉ
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="shop.html">
+            Shop
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="cart.html">
+            Cart 🛍️
+        </a>
+
+    </div>
+
+
+    <div class="nav-buttons">
+
+        <a href="login.html"
+           class="login-link">
+            Login
+        </a>
+
+        <a href="signup.html"
+           class="signup-button">
+            Sign Up
+        </a>
+
+    </div>
+
+</nav>
+
+
+
+<!-- PRODUCT DETAILS -->
+
+<section class="product-details-page">
+
+
+    <!-- PRODUCT IMAGE -->
+
+    <div class="product-detail-image">
+
+        <span class="product-detail-badge">
+            LUMÉ
+        </span>
+
+        <img
+            id="productImage"
+            src="images/velevet lip.jpeg"
+            alt="Product">
+
+    </div>
+
+
+
+    <!-- PRODUCT INFORMATION -->
+
+    <div class="product-detail-info">
+
+        <p
+            id="productCategory"
+            class="product-category">
+            LIPS
+        </p>
+
+
+        <h1 id="productName">
+            Velvet Lip
+        </h1>
+
+
+        <div class="detail-rating">
+            ⭐ <span id="productRating">4.8</span>
+
+            <span class="review-text">
+                120 reviews
+            </span>
+        </div>
+
+
+        <h2 id="productPrice"
+            class="detail-price">
+            $18
+        </h2>
+
+
+        <p id="productDescription"
+           class="detail-description">
+
+            A soft creamy lipstick with
+            a comfortable finish.
+
+        </p>
+
+
+
+        <!-- QUANTITY -->
+
+        <div class="detail-quantity">
+
+            <button onclick="changeQuantity(-1)">
+                −
+            </button>
+
+            <span id="productQuantity">
+                1
+            </span>
+
+            <button onclick="changeQuantity(1)">
+                +
+            </button>
+
+        </div>
+
+
+
+        <!-- ADD TO BAG -->
+
+        <button
+            id="productBagButton"
+            class="detail-bag-button">
+
+            🛍️ ADD TO BAG
+
+        </button>
+
+
+
+        <!-- FEATURES -->
+
+        <div class="detail-features">
+
+            <div>
+                🌸 Soft & comfortable
+            </div>
+
+            <div>
+                ✨ Everyday beauty
+            </div>
+
+            <div>
+                💗 Made for your glow
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        LUMÉ
+    </div>
+
+    <p>
+        Beauty that feels like you.
+    </p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

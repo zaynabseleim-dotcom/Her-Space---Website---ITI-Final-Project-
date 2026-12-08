@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>LUMÉ | Seller Dashboard</title>
+
+    <link rel="stylesheet" href="seller.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav class="seller-navbar">
+
+    <a href="index.html" class="seller-logo">
+        LUMÉ
+    </a>
+
+
+    <div class="seller-nav-right">
+
+        <a href="index.html">
+            Back to Store
+        </a>
+
+        <span class="seller-badge">
+            SELLER
+        </span>
+
+    </div>
+
+</nav>
+
+
+
+<main class="dashboard">
+
+
+    <!-- =========================
+         WELCOME
+    ========================= -->
+
+    <section class="dashboard-header">
+
+        <div>
+
+            <p class="eyebrow">
+                STORE MANAGEMENT
+            </p>
+
+            <h1>
+                Seller Dashboard
+            </h1>
+
+            <p>
+                Manage your beauty products and
+                find products using their ID.
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             STATISTICS
+        ========================= -->
+
+        <div class="stats">
+
+
+            <div class="stat-card">
+
+                <span>
+                    Total Products
+                </span>
+
+                <strong id="totalProducts">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    Units in Stock
+                </span>
+
+                <strong id="totalStock">
+                    0
+                </strong>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         SEARCH
+    ========================= -->
+
+    <section class="dashboard-panel">
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="small-label">
+                    PRODUCT SEARCH
+                </p>
+
+                <h2>
+                    Find a Product
+                </h2>
+
+                <p>
+                    Search for a beauty product
+                    using its product ID.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <form id="searchForm" class="search-form">
+
+            <input
+                type="number"
+                id="searchInput"
+                placeholder="Enter Product ID e.g. 101"
+                min="1"
+                required
+            >
+
+
+            <button type="submit">
+                Search Product
+            </button>
+
+        </form>
+
+
+        <div
+            id="searchResult"
+            class="search-result"
+        >
+
+            Enter a product ID to find a product.
+
+        </div>
+
+
+        <div
+            id="searchSteps"
+            class="search-steps"
+        ></div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         PRODUCTS
+    ========================= -->
+
+    <section class="products-section-dashboard">
+
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="small-label">
+                    INVENTORY
+                </p>
+
+                <h2>
+                    Your Products
+                </h2>
+
+                <p>
+                    All products available in your store.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="productGrid"
+            class="dashboard-product-grid"
+        ></div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         ADD PRODUCT
+    ========================= -->
+
+    <section class="dashboard-panel">
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="small-label">
+                    INVENTORY MANAGEMENT
+                </p>
+
+                <h2>
+                    Add New Product
+                </h2>
+
+                <p>
+                    Add a new beauty product to your store.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <form
+            id="addForm"
+            class="add-product-form"
+        >
+
+
+            <input
+                type="number"
+                id="newId"
+                placeholder="Product ID"
+                min="1"
+                required
+            >
+
+
+            <input
+                type="text"
+                id="newName"
+                placeholder="Product Name"
+                required
+            >
+
+
+            <input
+                type="number"
+                id="newPrice"
+                placeholder="Price"
+                min="0"
+                step="0.01"
+                required
+            >
+
+
+            <input
+                type="text"
+                id="newCategory"
+                placeholder="Category"
+                required
+            >
+
+
+            <input
+                type="number"
+                id="newStock"
+                placeholder="Stock"
+                min="0"
+                required
+            >
+
+
+            <button type="submit">
+                Add Product
+            </button>
+
+
+        </form>
+
+
+        <p
+            id="addMessage"
+            class="add-message"
+        ></p>
+
+
+    </section>
+
+
+</main>
+
+
+<script src="seller.js"></script>
+
+</body>
+
+</html>

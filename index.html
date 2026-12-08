@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUMÉ | Beauty & Makeup</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            LUMÉ
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html" class="active">Home</a>
+
+            <a href="shop.html">Shop</a>
+
+            <a href="about.html">About</a>
+
+            <a href="cart.html">Cart 🛍️</a>
+
+        </div>
+
+        <div class="nav-buttons">
+
+            <a href="login.html" class="login-link">
+                Login
+            </a>
+
+            <a href="signup.html" class="signup-button">
+                Sign Up
+            </a>
+
+            <a href="seller.html" class="seller-button">
+             Seller Dashboard
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <!-- LEFT -->
+
+        <div class="hero-text">
+
+            <p class="small-title">
+
+                <span></span>
+
+                WHAT FEELS LIKE YOU
+
+            </p>
+
+
+            <h1>
+                YOUR BEAUTY.<br>
+                YOUR GLOW.
+            </h1>
+
+
+            <p class="description">
+
+                Soft colors, effortless textures and beauty
+                essentials made for every day.
+
+            </p>
+
+
+            <a href="shop.html" class="shop-button">
+
+                SHOP COLLECTION
+
+                <span>→</span>
+
+            </a>
+
+        </div>
+
+
+        <!-- RIGHT CIRCLE -->
+
+        <div class="beauty-circle">
+
+            <!-- Orbit -->
+
+            <div class="orbit"></div>
+
+
+            <!-- Lipstick -->
+
+            <div class="lipstick">
+
+                <div class="lipstick-color"></div>
+
+                <div class="gold-part"></div>
+
+                <div class="lipstick-base"></div>
+
+            </div>
+
+
+            <!-- Animated Emojis -->
+
+            <div class="emoji heart-one">
+                💗
+            </div>
+
+            <div class="emoji heart-two">
+                💗
+            </div>
+
+            <div class="emoji heart-three">
+                💗
+            </div>
+
+
+            <div class="emoji sparkle-one">
+                ✨
+            </div>
+
+            <div class="emoji sparkle-two">
+                ✨
+            </div>
+
+            <div class="emoji sparkle-three">
+                ✨
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section class="categories-section">
+
+        <div class="section-title">
+
+            <p>EXPLORE</p>
+
+            <h2>Shop By Category</h2>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <div class="category-icon">💄</div>
+                <h3>Lips</h3>
+                <p>Soft & beautiful colors</p>
+            </div>
+
+
+            <div class="category-card">
+                <div class="category-icon">🌸</div>
+                <h3>Cheeks</h3>
+                <p>Natural rosy glow</p>
+            </div>
+
+
+            <div class="category-card">
+                <div class="category-icon">👁️</div>
+                <h3>Eyes</h3>
+                <p>Define your beauty</p>
+            </div>
+
+
+            <div class="category-card">
+                <div class="category-icon">✨</div>
+                <h3>Glow</h3>
+                <p>Shine your way</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BEST SELLERS -->
+
+<section class="products-section">
+
+    <div class="section-title">
+
+        <p>OUR FAVORITES</p>
+
+        <h2>Best Sellers</h2>
+
+        <span class="section-subtitle">
+            Loved by you. Chosen by many. ♡
+        </span>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- CARD 1 -->
+
+        <div class="flip-card">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+
+                    <div class="product-image">
+
+                        <span class="best-badge">
+                            BEST SELLER
+                        </span>
+
+                        <span class="heart">
+                            ♡
+                        </span>
+
+                        <img src="images/velevet lip.jpeg"
+                             alt="Velvet Lip">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Velvet Lip</h3>
+
+                        <div class="rating">
+                            ★ 4.8
+                            <span>|</span>
+                            120 reviews
+                        </div>
+
+                        <p class="price">
+                            $18
+                        </p>
+
+                        <p class="product-description">
+                            A soft creamy lipstick with
+                            a comfortable finish.
+                        </p>
+
+                        <button
+                            class="bag-button"
+                            onclick="addProductToCartWithQuantity('Velvet Lip', 18)">
+
+                            🛍️ ADD TO BAG
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flip-card-back">
+
+                    <h3>Velvet Lip</h3>
+
+                    <div class="rating">
+                        ★ 4.8
+                    </div>
+
+                    <p>
+                        A soft creamy lipstick with
+                        a comfortable finish.
+                    </p>
+
+                    <a href="product.html">
+                        View Product →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CARD 2 -->
+
+        <div class="flip-card">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+
+                    <div class="product-image">
+
+                        <span class="best-badge">
+                            BEST SELLER
+                        </span>
+
+                        <span class="heart">
+                            ♡
+                        </span>
+
+                        <img src="images/peach Blush.jpeg"
+                             alt="Rose Blush">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Rose Blush</h3>
+
+                        <div class="rating">
+                            ★ 4.9
+                            <span>|</span>
+                            200 reviews
+                        </div>
+
+                        <p class="price">
+                            $22
+                        </p>
+
+                        <p class="product-description">
+                            A natural blush for a
+                            fresh everyday look.
+                        </p>
+
+                        <button
+                            class="bag-button"
+                            onclick="addProductToCartWithQuantity('Rose Blush', 22)">
+
+                            🛍️ ADD TO BAG
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flip-card-back">
+
+                    <h3>Rose Blush</h3>
+
+                    <div class="rating">
+                        ★ 4.9
+                    </div>
+
+                    <p>
+                        A natural blush for a
+                        fresh everyday look.
+                    </p>
+
+                    <a href="shop.html">
+                        View Product →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CARD 3 -->
+
+        <div class="flip-card">
+
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+
+                    <div class="product-image">
+
+                        <span class="best-badge">
+                            BEST SELLER
+                        </span>
+
+                        <span class="heart">
+                            ♡
+                        </span>
+
+                        <img src="images/glow droups 2.jpeg"
+                             alt="Glow Drops">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Glow Drops</h3>
+
+                        <div class="rating">
+                            ★ 4.7
+                            <span>|</span>
+                            150 reviews
+                        </div>
+
+                        <p class="price">
+                            $26
+                        </p>
+
+                        <p class="product-description">
+                            Lightweight drops for
+                            a radiant glow.
+                        </p>
+
+                        <button
+                            class="bag-button"
+                            onclick="addProductToCartWithQuantity('Glow Drops', 26)">
+
+                            🛍️ ADD TO BAG
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flip-card-back">
+
+                    <h3>Glow Drops</h3>
+
+                    <div class="rating">
+                        ★ 4.7
+                    </div>
+
+                    <p>
+                        Lightweight drops for
+                        a radiant glow.
+                    </p>
+
+                    <a href="shop.html">
+                        View Product →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- REVIEWS -->
+
+    <section class="reviews-section">
+
+        <div class="section-title">
+
+            <p>LOVE FROM YOU</p>
+
+            <h2>What Our Customers Say</h2>
+
+        </div>
+
+
+        <div class="reviews-grid">
+
+            <div class="review-card">
+
+                <div>★★★★★</div>
+
+                <p>
+                    "The products are so beautiful
+                    and feel amazing on my skin."
+                </p>
+
+                <h4>— Sarah</h4>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div>★★★★★</div>
+
+                <p>
+                    "I love the soft colors and
+                    simple packaging!"
+                </p>
+
+                <h4>— Maya</h4>
+
+            </div>
+
+
+            <div class="review-card">
+
+                <div>★★★★★</div>
+
+                <p>
+                    "LUMÉ has become my favorite
+                    everyday beauty brand."
+                </p>
+
+                <h4>— Lina</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            LUMÉ
+        </div>
+
+        <p>
+            Beauty that feels like you.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="shop.html">Shop</a>
+
+            <a href="about.html">About</a>
+
+            <a href="cart.html">Cart</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 LUMÉ Beauty. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

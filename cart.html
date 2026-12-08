@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>LUMÉ | Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            LUMÉ
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="shop.html">
+                Shop
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="cart.html" class="active">
+                Cart 🛍️
+            </a>
+
+        </div>
+
+        <div class="nav-buttons">
+
+            <a href="login.html"
+                class="login-link">
+                Login
+            </a>
+
+            <a href="signup.html"
+                class="signup-button">
+                Sign Up
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="cart-section">
+        <div class="section-title">
+
+            <p>YOUR BAG</p>
+
+            <h1>
+                Shopping Cart
+            </h1>
+
+        </div>
+
+
+        <div class="cart-layout">
+
+            <div id="cartItems"
+                class="cart-items">
+
+            </div>
+
+
+            <div class="cart-summary">
+
+                <h2>
+                    Order Summary
+                </h2>
+
+                <div class="summary-row">
+
+                    <span>
+                        Subtotal
+                    </span>
+
+                    <span id="subtotal">
+                        $0
+                    </span>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>
+                        Shipping
+                    </span>
+
+                    <span>
+                        $5
+                    </span>
+
+                </div>
+
+
+                <hr>
+
+
+                <div class="summary-total">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <span id="total">
+                        $5
+                    </span>
+
+                </div>
+
+
+                <button
+                    class="checkout-button"
+                    onclick="checkout()">
+
+                    CHECKOUT
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <div class="footer-logo">
+            LUMÉ
+        </div>
+
+        <p>
+            Beauty that feels like you.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
